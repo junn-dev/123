@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tải Eduso Assistant cho Windows</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --pill: #0f172a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #64748b;
+        --accent: #2563eb;
+        --accent-hover: #1d4ed8;
+        --pill: #f1f5f9;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn:active { transform: translateY(1px); }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .meta-item {
+      background: var(--pill);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .meta-label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .meta-value {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .hash-box {
+      margin-top: 14px;
+      padding: 10px 12px;
+      background: var(--pill);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .hash-text {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--text);
+    }
+    .copy-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 7px;
+      padding: 4px 10px;
+      font-size: 0.76rem;
+      cursor: pointer;
+    }
+    .copy-btn:hover { border-color: var(--accent); }
+    details {
+      margin-top: 18px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+    summary {
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      user-select: none;
+    }
+    summary:hover { color: var(--text); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.85rem;
+    }
+    td {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    td:first-child {
+      padding-right: 12px;
+      white-space: nowrap;
+    }
+    kbd {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.78rem;
+      background: var(--pill);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 6px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Eduso Assistant</h1>
+    <p class="subtitle">Bản Windows x64 tự chạy. Đặt biến môi trường <code>OPENAI_API_KEY</code> bằng khóa cá nhân trước khi mở. Ảnh vùng chọn sẽ được gửi đến dịch vụ API có thể tính phí.</p>
+
+    <a class="btn" href="./EdusoBypass.exe" download="EdusoBypass.exe">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      <span>Tải xuống EdusoBypass.exe</span>
+    </a>
+
+    <div class="meta">
+      <div class="meta-item">
+        <span class="meta-label">Dung lượng</span>
+        <span class="meta-value" id="size">11.17 MiB</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Hệ điều hành</span>
+        <span class="meta-value">Windows x64</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Cập nhật</span>
+        <span class="meta-value" id="date">15/12/2026</span>
+      </div>
+    </div>
+
+    <div class="hash-box" title="SHA-256 checksum">
+      <span class="hash-text" id="sha256">SHA-256: 4bd4a2e23762c2bf58b09173f9d47ced7271c031a08b586a4cd215afae24d746</span>
+      <button type="button" class="copy-btn" id="copyBtn">Sao chép</button>
+    </div>
+
+    <details>
+      <summary>Phím tắt điều khiển nhanh</summary>
+      <table>
+        <tr><td><kbd>Shift+X+Z</kbd></td><td>Chụp vùng màn hình (chọn hai góc, lấy đủ đề và phương án)</td></tr>
+        <tr><td><kbd>ESC</kbd></td><td>Hủy chụp hoặc hủy yêu cầu đang xử lý</td></tr>
+        <tr><td><kbd>Shift+Caps+Z</kbd></td><td>Ẩn / Hiện cửa sổ kết quả</td></tr>
+        <tr><td><kbd>Shift+Caps+W/A/S/D</kbd></td><td>Di chuyển cửa sổ (hỗ trợ nhiều màn hình)</td></tr>
+        <tr><td><kbd>Shift+Caps+PgUp/PgDn</kbd></td><td>Cuộn nội dung khi đáp án dài</td></tr>
+        <tr><td><kbd>Shift+Caps+ + / -</kbd></td><td>Tăng / Giảm độ đậm chữ</td></tr>
+        <tr><td><kbd>Shift+Caps+0</kbd></td><td>Khôi phục vị trí và độ mờ mặc định</td></tr>
+        <tr><td><kbd>Shift+Caps+Y</kbd></td><td>Thoát hoàn toàn chương trình</td></tr>
+      </table>
+    </details>
+  </main>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    const hash = document.getElementById('sha256').textContent.split(' ').pop();
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(hash);
+        copyBtn.textContent = 'Đã chép';
+        setTimeout(() => { copyBtn.textContent = 'Sao chép'; }, 1500);
+      } catch {
+        copyBtn.textContent = 'Lỗi';
+      }
+    });
+  </script>
+</body>
+</html>
